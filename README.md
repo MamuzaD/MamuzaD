@@ -21,16 +21,20 @@ I'm a CS student at UNLV. I ship things across multiple stacks and take any excu
 
 ## Featured projects
 
+- [Senu](https://github.com/MamuzaD/senu)
+  - TypeScript, Bun, React, OpenTUI, SQLite, MCP
+  - Terminal dashboard to watch, search, and resume Claude Code, Codex, and OpenCode agents
+  - MCP server lets Claude and Codex agents launch, message, and get results from each other
 - [Fomo](https://github.com/Fomo-Find-Out-More-Often/fomo)
   - Next.js, Expo, Convex, Turborepo
   - Centralized hub for local events; monorepo with shared web + mobile apps and a real-time backend
   - Won 1st Place in Computer Science at UNLV’s Senior Design Competition
-- [Vidlogd](https://github.com/mamuzad/vidlogd)
+- [Lectr](https://github.com/MamuzaD/lectr)
+  - Go, Bubble Tea, MLX Whisper, launchd
+  - Matches iCloud Voice Memos to your class schedule and transcribes them on-device, with resumable runs
+- [Vidlogd](https://github.com/MamuzaD/vidlogd)
   - Go, Bubble Tea, YouTube Data API
   - Terminal video logger with CRUD + fuzzy search; analytics across 5+ metrics
-- [FlipTrick](https://github.com/mamuzad/fliptrick)
-  - Swift, UIKit, CoreMotion
-  - Motion-based iOS game detecting flips/spins/rotations via CoreMotion; real-time scoring with combo multipliers
 
 <!--
 ## Languages
